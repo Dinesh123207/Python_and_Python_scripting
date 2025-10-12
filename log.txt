@@ -1,0 +1,7 @@
+2025-09-18 09:15:23 - INFO - User admin logged in successfully
+2025-09-18 09:16:02 - ERROR - Failed login attempt for user root
+2025-09-18 09:17:45 - ERROR - Failed login attempt for user guest
+2025-09-18 09:20:11 - INFO - User neha logged in successfully
+2025-09-18 09:22:50 - ERROR - Failed login attempt for user admin
+2025-09-18 09:25:33 - INFO - User amit logged in successfully
+2025-09-18 09:30:00 - ERROR - Failed login attempt for user test
