@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Python_and_Python_scripting — Project Banner" />
+</p>
+
 # Python & Python Scripting
 
 ## Detailed Summary
